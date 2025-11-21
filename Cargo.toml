@@ -1,0 +1,9 @@
+[package]
+name = "matrix_minor"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "matrix_minor"
+path = "src/main.rs"
+
